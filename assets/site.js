@@ -4,8 +4,7 @@ var depth=location.pathname.replace(/[^/]*$/,"").split("/").filter(Boolean).leng
 var base=document.querySelector('link[rel=stylesheet]').getAttribute("href").replace("assets/style.css","");
 var m=d.getElementById("menu"),n=d.getElementById("nav");
 m.onclick=function(){var o=n.classList.toggle("open");m.setAttribute("aria-expanded",o)};
-d.getElementById("theme").onclick=function(){var h=d.documentElement,c=h.getAttribute("data-theme");
- var dark=c?c==="dark":true;var t=dark?"light":"dark";h.setAttribute("data-theme",t);try{localStorage.setItem("theme",t)}catch(e){}};
+var tg=d.getElementById("theme");function sync(){tg.setAttribute("aria-checked",d.documentElement.getAttribute("data-theme")==="dark")}sync();tg.onclick=function(){var h=d.documentElement,t=h.getAttribute("data-theme")==="dark"?"light":"dark";h.setAttribute("data-theme",t);try{localStorage.setItem("theme",t)}catch(e){}sync()};
 var s=d.getElementById("search"),q=d.getElementById("q"),r=d.getElementById("res"),idx=null;
 d.getElementById("srch").onclick=function(){s.hidden=!s.hidden;if(!s.hidden){q.focus();load()}};
 d.addEventListener("keydown",function(e){if(e.key==="Escape")s.hidden=true;if(e.key==="/"&&d.activeElement.tagName!=="INPUT"&&d.activeElement.tagName!=="TEXTAREA"){e.preventDefault();s.hidden=false;q.focus();load()}});
