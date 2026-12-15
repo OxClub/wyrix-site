@@ -1,0 +1,604 @@
+{
+ "classification-of-elements-and-periodicity-in-properties": {
+  "title": "Classification of Elements and Periodicity in Properties",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "gravitation": {
+  "title": "Gravitation",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-archive": {
+  "title": "The Last Archive",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "the-lattice": {
+  "title": "The Lattice",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "mechanical-properties-of-solids": {
+  "title": "Mechanical Properties of Solids",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "saat-bahno-ka-dweep": {
+  "title": "सात बहनों का द्वीप",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "equilibrium": {
+  "title": "Equilibrium",
+  "price": 130,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "laws-of-motion": {
+  "title": "Laws of Motion",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "system-of-particles-and-rotational-motion": {
+  "title": "System of Particles and Rotational Motion",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "silent-shadows-of-the-unseen": {
+  "title": "Silent Shadows of the Unseen",
+  "price": 399,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "solutions": {
+  "title": "Solutions",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "parichit-anjaan-prem-aur-dhan-ki-kahani": {
+  "title": "Parichit Anjaan, Prem aur Dhan ki Kahani",
+  "price": 99,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "current-electricity": {
+  "title": "Current Electricity",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "organic-chemistry-some-basic-principles-and-techniques": {
+  "title": "Organic Chemistry – Some Basic Principles and Techniques",
+  "price": 130,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "magnetism-and-matter": {
+  "title": "Magnetism and Matter",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "structure-of-atom": {
+  "title": "Structure of Atom",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "motion-in-two-dimensions": {
+  "title": "Motion in Two Dimensions",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "electromagnetic-induction": {
+  "title": "Electromagnetic Induction",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "electric-charges-and-fields": {
+  "title": "Electric Charges and Fields",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "electromagnetic-waves": {
+  "title": "Electromagnetic Waves",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "nuclei": {
+  "title": "Nuclei",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "haloalkanes-and-haloarenes-complete-study-guide-for-class-12-chemistry": {
+  "title": "Haloalkanes and Haloarenes: Complete Study Guide for Class 12 Chemistry",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "familiar-strangers-a-story-of-love-and-wealth": {
+  "title": "Familiar Strangers: A Story of Love and Wealth",
+  "price": 99,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "moving-charges-and-magnetism": {
+  "title": "Moving Charges and Magnetism",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "units-and-measurement-notes-pyq-numericals": {
+  "title": "Units and Measurement – Notes, PYQ & Numericals",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "thermodynamics": {
+  "title": "Thermodynamics",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "semiconductor-electronics-materials-devices-and-simple-circuits": {
+  "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "chemical-thermodynamics": {
+  "title": "Chemical Thermodynamics",
+  "price": 126,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "motion-in-straight-line-class-11-physics": {
+  "title": "Motion in straight line class 11 physics",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "ray-optics-and-optical-instruments": {
+  "title": "Ray Optics and Optical Instruments",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "work-energy-and-power": {
+  "title": "Work, Energy, and Power",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "wave-optics": {
+  "title": "Wave Optics",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "quantum-oblivion": {
+  "title": "Quantum Oblivion",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "vampires": {
+  "title": "vampires",
+  "price": 100,
+  "formats": [],
+  "available": false
+ },
+ "kinetic-theory": {
+  "title": "Kinetic Theory",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-island-of-the-seven-sisters": {
+  "title": "The Island of the Seven Sisters",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "oscillations": {
+  "title": "Oscillations",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "vampires-the-immortals": {
+  "title": "vampires the immortals",
+  "price": 80,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "thermal-properties-of-matter": {
+  "title": "Thermal Properties of Matter",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "waves": {
+  "title": "Waves",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "alternating-current": {
+  "title": "Alternating Current",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "echoes-of-the-void-moscow-s-digital-abyss": {
+  "title": "Echoes of the Void: Moscow's Digital Abyss",
+  "price": 399,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "redox-reactions": {
+  "title": "Redox Reactions",
+  "price": 130,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "hydrocarbons": {
+  "title": "Hydrocarbons",
+  "price": 120,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "chemical-bonding-and-molecular-structure": {
+  "title": "Chemical Bonding and Molecular Structure",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "some-basic-concepts-of-chemistry": {
+  "title": "Some Basic Concepts of Chemistry",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-ledger-of-the-unseen": {
+  "title": "The Ledger of the Unseen",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "atoms": {
+  "title": "Atoms",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "dual-nature-of-radiation-and-matter": {
+  "title": "Dual Nature of Radiation and Matter",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "eternal-hunt": {
+  "title": "Eternal Hunt",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "cybersecurity-in-2026-limits-levers-and-the-path-forward": {
+  "title": "Cybersecurity in 2026 Limits, Levers, and the Path Forward",
+  "price": 499,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
+ },
+ "mechanical-properties-of-fluids": {
+  "title": "Mechanical Properties of Fluids",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "electrostatic-potential-and-capacitance-notes-200-mcqs-pyqs-solved-numericals-for-class-12-physics-neet-jee-main-board-exams": {
+  "title": "Electrostatic Potential and Capacitance: Notes, 200 MCQs, PYQs & Solved Numericals for Class 12 Physics | NEET, JEE Main & Board Exams",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "sql-injection-the-hidden-threat": {
+  "title": "SQL Injection: The Hidden Threat",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-lullaby": {
+  "title": "The Last Lullaby",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-warrior-and-the-wildfire": {
+  "title": "The Warrior and the Wildfire",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-healing-mind": {
+  "title": "The Healing Mind",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-signal": {
+  "title": "The Last Signal",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-signal-hindi": {
+  "title": "The Last Signal (हिंदी)",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-confession": {
+  "title": "The Last Confession",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-last-train-from-platform-7": {
+  "title": "The Last Train from Platform 7",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "pyar-ki-chhoti-chhoti-baatein": {
+  "title": "प्यार की छोटी-छोटी बातें",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "andheron-mein-chhupa-ishq": {
+  "title": "अँधेरों में छुपा इश्क़",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "ishq-ka-andhera-sach": {
+  "title": "इश्क़ का अंधेरा सच",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "jail-se-faraar": {
+  "title": "जेल से फरार",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "toote-sapno-ka-shehar": {
+  "title": "टूटे सपनों का शहर",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "electrochemistry": {
+  "title": "Electrochemistry: Class 12 Chemistry Chapter 2",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "coordination-compounds": {
+  "title": "Coordination Compounds: Class 12 Chemistry Chapter 5",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "amines": {
+  "title": "Amines: Class 12 Chemistry Chapter 9",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "biomolecules": {
+  "title": "Biomolecules: Class 12 Chemistry Chapter 10",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "alcohols-phenols-and-ethers": {
+  "title": "Alcohols, Phenols and Ethers: Class 12 Chemistry Chapter 7",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "aldehydes-ketones-and-carboxylic-acids": {
+  "title": "Aldehydes, Ketones and Carboxylic Acids: Class 12 Chemistry Chapter 8",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "chemical-kinetics": {
+  "title": "Chemical Kinetics: Class 12 Chemistry Chapter 3",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "d-and-f-block-elements": {
+  "title": "The d- and f-Block Elements: Class 12 Chemistry Chapter 4",
+  "price": 99,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ }
+}
