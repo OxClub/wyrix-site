@@ -47,3 +47,14 @@ export function readToken(token = "") {
   } catch { return null; }
 }
 export const bookFromOrder = (order) => order?.order_tags?.book || order?.order_note || "";
+
+export const withCors = (fn) => async (event, ctx) => {
+  const origin = (event.headers && (event.headers.origin || event.headers.Origin)) || "";
+  const allowed = [env("SITE_URL", "https://wyrix.in"), "https://wyrix.in", "https://www.wyrix.in"];
+  const h = allowed.includes(origin)
+    ? { "Access-Control-Allow-Origin": origin, Vary: "Origin", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type" }
+    : {};
+  if (event.httpMethod === "OPTIONS") return { statusCode: 204, headers: h, body: "" };
+  const r = await fn(event, ctx);
+  return { ...r, headers: { ...(r.headers || {}), ...h } };
+};

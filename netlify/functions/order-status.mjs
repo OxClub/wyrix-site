@@ -1,6 +1,6 @@
-import { json, getBook, cashfree, makeToken, bookFromOrder } from "./_lib.mjs";
+import { withCors, json, getBook, cashfree, makeToken, bookFromOrder } from "./_lib.mjs";
 
-export const handler = async (event) => {
+const run = async (event) => {
   const id = (event.queryStringParameters || {}).order_id || "";
   if (!/^[A-Za-z0-9_-]{6,60}$/.test(id)) return json(400, { error: "Bad order id" });
   const r = await cashfree("/orders/" + encodeURIComponent(id));
@@ -13,3 +13,5 @@ export const handler = async (event) => {
   const links = book.formats.map((f) => ({ label: f.toUpperCase(), url: "/api/download?t=" + makeToken(id, slug, f) }));
   return json(200, { status: "PAID", title: book.title, links });
 };
+
+export const handler = withCors(run);

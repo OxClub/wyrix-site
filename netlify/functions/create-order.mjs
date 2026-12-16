@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
-import { env, json, getBook, cashfree, mode } from "./_lib.mjs";
+import { withCors, env, json, getBook, cashfree, mode } from "./_lib.mjs";
 
-export const handler = async (event) => {
+const run = async (event) => {
   if (event.httpMethod !== "POST") return json(405, { error: "Method not allowed" });
   let b;
   try { b = JSON.parse(event.body || "{}"); } catch { return json(400, { error: "Bad request" }); }
@@ -32,3 +32,5 @@ export const handler = async (event) => {
   }
   return json(200, { order_id: orderId, payment_session_id: r.data.payment_session_id, mode: mode() });
 };
+
+export const handler = withCors(run);

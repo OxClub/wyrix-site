@@ -37,3 +37,10 @@
   to = "/404.html"
   status = 404
   force = true
+
+# the api.wyrix.in address only serves /api/*; everything else goes to the real website
+[[redirects]]
+  from = "https://api.wyrix.in/*"
+  to = "https://wyrix.in/:splat"
+  status = 301
+  force = true
