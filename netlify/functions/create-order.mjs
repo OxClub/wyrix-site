@@ -21,7 +21,7 @@ const run = async (event) => {
       order_amount: Number(book.price.toFixed(2)),          // price comes from the server, never from the browser
       order_currency: "INR",
       customer_details: { customer_id: "c" + crypto.createHash("sha1").update(email.toLowerCase()).digest("hex").slice(0, 20), customer_name: name, customer_email: email, customer_phone: phone },
-      order_meta: { return_url: `${site}/books/thank-you/?order_id={order_id}`, notify_url: `${site}/api/webhook` },
+      order_meta: { return_url: `${site}/books/thank-you/?order_id={order_id}`, notify_url: `${env("API_URL", "https://api.wyrix.in")}/api/webhook` },
       order_note: String(b.slug),
       order_tags: { book: String(b.slug) },
     }),
