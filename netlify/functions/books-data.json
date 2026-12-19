@@ -600,5 +600,46 @@
    "pdf"
   ],
   "available": true
+ },
+ "blood-of-the-seven-dynasties": {
+  "title": "Blood of the Seven Dynasties",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "red-moons-covenant": {
+  "title": "Red Moon's Covenant",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "shadows-of-the-spotlight": {
+  "title": "Shadows of the Spotlight",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "the-grief-syndicate": {
+  "title": "The Grief Syndicate",
+  "price": 299,
+  "formats": [
+   "pdf"
+  ],
+  "available": true
+ },
+ "hansi-ke-jungle-ki-kahaniyan": {
+  "title": "हँसी के जंगल की कहानियाँ",
+  "price": 99,
+  "formats": [
+   "pdf",
+   "epub"
+  ],
+  "available": true
  }
 }
